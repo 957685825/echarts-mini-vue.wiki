@@ -85,7 +85,9 @@ npm账号：sunyuese
 邮箱：957685825@qq.com
 ```
 npm run lib
+```
 npm login
+```
 npm publish
 ```
 
